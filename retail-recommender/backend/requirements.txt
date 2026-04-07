@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+scipy
+scikit-learn
+openpyxl
+matplotlib
+seaborn
+python-multipart
+kaggle

@@ -1,0 +1,4 @@
+﻿Invoice,StockCode,Description,Quantity,InvoiceDate,Price,Customer ID,Country
+U1001,P001,Notebook,2,2026-01-10,50,90001,India
+U1002,P002,Pen Set,3,2026-01-11,12.5,90002,India
+U1003,P001,Notebook,1,2026-02-01,50,90001,India

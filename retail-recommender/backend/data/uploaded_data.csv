@@ -1,0 +1,19 @@
+invoice_no,product_id,product_name,quantity,invoice_date,unit_price,customer_id,Country,total_spend
+10001,P001,Notebook A5 Lined,2,2026-05-01 10:00:00,4.5,17841,United Kingdom,9.0
+10001,P002,Ballpoint Pen Pack of 10,5,2026-05-01 10:00:00,2.99,17841,United Kingdom,14.950000000000001
+10002,P003,Sticky Notes 100 Pack,3,2026-06-01 11:15:00,1.75,14527,Germany,5.25
+10002,P004,Desk Organiser Wooden,1,2026-06-01 11:15:00,12.99,14527,Germany,12.99
+10002,P005,Highlighter Set 6 Colours,2,2026-06-01 11:15:00,3.49,14527,Germany,6.98
+10003,P006,A4 Printer Paper 500 Sheets,4,2026-07-01 09:30:00,6.99,13085,France,27.96
+10004,P001,Notebook A5 Lined,1,2026-07-01 14:00:00,4.5,17922,United Kingdom,4.5
+10004,P007,Stapler Heavy Duty,1,2026-07-01 14:00:00,8.25,17922,United Kingdom,8.25
+10005,P008,Whiteboard Marker Set,3,2026-08-01 10:45:00,5.1,15311,Netherlands,15.299999999999999
+10005,P009,Ring Binder A4 2-Inch,2,2026-08-01 10:45:00,3.8,15311,Netherlands,7.6
+10005,P003,Sticky Notes 100 Pack,6,2026-08-01 10:45:00,1.75,15311,Netherlands,10.5
+10006,P010,Laminator Pouch A4 100 Pack,2,2026-09-01 13:00:00,9.99,12748,Australia,19.98
+10007,P004,Desk Organiser Wooden,1,2026-10-01 15:30:00,12.99,17841,United Kingdom,12.99
+10007,P011,Paper Clips Box of 100,10,2026-10-01 15:30:00,0.99,17841,United Kingdom,9.9
+10008,P002,Ballpoint Pen Pack of 10,3,2026-11-01 09:00:00,2.99,16029,Spain,8.97
+10008,P006,A4 Printer Paper 500 Sheets,2,2026-11-01 09:00:00,6.99,16029,Spain,13.98
+10009,P012,Index Card Dividers A-Z,1,2026-12-01 11:20:00,4.25,13085,France,4.25
+10009,P005,Highlighter Set 6 Colours,4,2026-12-01 11:20:00,3.49,13085,France,13.96
